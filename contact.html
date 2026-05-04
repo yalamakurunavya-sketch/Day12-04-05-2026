@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CONTACT</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        /*header*/
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+            color: white;
+            letter-spacing: 1.3px;
+            background: transparent;
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 10;
+        }
+
+        .logo {
+            font-size: 25px;
+        }
+
+        .info a {
+            text-decoration: none;
+            color: white;
+        }
+
+        .info a:active {
+            text-decoration: underline;
+        }
+
+        .info {
+            display: flex;
+            flex-direction: row;
+            gap: 20px;
+            font-size: 25px;
+            letter-spacing: 1.3px;
+        }
+
+        .icons a {
+            background-color: #f78da7;
+            color: black;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            text-decoration: none;
+        }
+
+        .info .active {
+            text-decoration: underline;
+            color: white;
+        }
+
+        .icons a:hover {
+            background-color: white;
+        }
+
+        .title {
+            color: white;
+            text-align: center;
+            margin-top: 15%;
+        }
+
+        .title h1 {
+            font-size: 60px;
+            line-height: 66px;
+            font-weight: 400;
+            letter-spacing: 0px;
+        }
+
+        .fixed-buttons {
+            position: fixed;
+            right: 0;
+            top: 60%;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            z-index: 1000;
+        }
+
+        .demo-box {
+            background: white;
+            color: black;
+            padding: 20px 25px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .demo-box span {
+            font-size: 40px;
+            font-weight: bold;
+        }
+
+        .demo-box p {
+            margin: 0;
+            line-height: 1.2;
+        }
+
+        .buy-btn {
+            background: #ff0057;
+            color: white;
+            text-decoration: none;
+            padding: 22px 25px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: bold;
+        }
+
+        .buy-btn:hover {
+            opacity: 0.9;
+        }
+
+        .top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 70px;
+            height: 70px;
+            border: 3px solid pink;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: pink;
+            font-size: 32px;
+            cursor: pointer;
+        }
+
+        /*location*/
+        .location {
+            position: relative;
+            width: 100%;
+            height: 500px;
+        }
+
+        .location::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.6);
+            z-index: 1;
+        }
+
+        .location iframe {
+            width: 100%;
+            height: 100%;
+            display: block;
+            position: relative;
+            z-index: 0;
+        }
+
+        /*form*/
+        .content {
+            width: 70%;
+            background: white;
+            margin: -150px auto 0 auto;
+            padding: 50px 60px;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 80px;
+            position: relative;
+            z-index: 10;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        .form {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .form input,
+        .form textarea {
+            width: 100%;
+            border: none;
+            border-bottom: 1px solid #222;
+            background: transparent;
+            padding: 15px 0;
+            margin-bottom: 30px;
+            font-size: 18px;
+        }
+
+        .form button {
+            width: 120px;
+            padding: 14px 0;
+            background: transparent;
+            border: 1px solid #222;
+            letter-spacing: 4px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .form button:hover {
+            background: black;
+            color: white;
+        }
+
+        .information {
+            flex: 1;
+            text-align: center;
+            padding-top: 20px;
+        }
+
+        .information h2 {
+            font-size: 52px;
+            font-weight: 300;
+            margin-bottom: 25px;
+        }
+
+        .information h2 span {
+            font-style: italic;
+            font-weight: bold;
+        }
+
+        .information p {
+            color: #777;
+            line-height: 1.9;
+            font-size: 18px;
+        }
+
+        .items {
+            background: url("Images/contact-us-img-1.png") no-repeat;
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+        }
+
+        /*footer*/
+        footer {
+            background-image:
+                linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+                url("Images/img-gallery-5-700x948.jpeg");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            height: 400px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .footer {
+            text-align: center;
+            color: white;
+        }
+
+        .footer .logo h5 {
+            font-size: 30px;
+        }
+
+        .footer p {
+            max-width: 400px;
+            margin: 20px auto;
+            line-height: 1.6;
+            font-size: 18px;
+            font-style: normal;
+            font-weight: 400;
+        }
+
+        .footer .icons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .icons a {
+            background-color: #f78da7;
+            color: black;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+    <section class="location">
+        <header>
+            <div class="header">
+                <div class="logo">
+                    <h1>bridge</h1>
+                </div>
+                <div class="info">
+                    <a href="home.html">HOME</a>
+                    <a href="team.html">TEAM</a>
+                    <a href="about.html">ABOUT</a>
+                    <a href="contact.html">CONTACT</a>
+                </div>
+                <div class="icons">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <div class="fixed-buttons">
+                <div class="demo-box">
+                    <span>630+</span>
+                    <p>Bridge demos</p>
+                </div>
+                <a href="#" class="buy-btn">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    BUY NOW $69
+                </a>
+            </div>
+        </header>
+
+        <div class="top">
+            <i class="fa-solid fa-angles-up"></i>
+        </div>
+
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15441.421108620298!2d78.53545266982582!3d14.635763064998104!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bb38415c2014b91%3A0xf00b1495b18f53a8!2sMaheshwara%20Nagar%2C%20Valasa%20Palle%2C%20Andhra%20Pradesh%20516309!5e0!3m2!1sen!2sin!4v1777635515350!5m2!1sen!2sin"
+            allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+        <div class="content">
+            <div class="form">
+                <input type="text" placeholder="Name*">
+                <input type="email" placeholder="Email*">
+                <textarea placeholder="Message"></textarea>
+                <button>SEND</button>
+            </div>
+            <div class="information">
+                <h2><span>Visit</span> our shops</h2>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                <p>09:00 - 19h Monday - Friday</p>
+                <p>75-11 Jewett Ave Jersey City, NJ</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="items"></section>
+
+    <footer>
+        <div class="footer">
+            <div class="logo">
+                <h5>bridge</h5>
+            </div>
+            <p>&copy; Copyright Qode Interactive — All Rights Reserved Proudly Made For You.</p>
+            <div class="icons">
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

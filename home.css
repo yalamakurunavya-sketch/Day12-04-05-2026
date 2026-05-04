@@ -1,0 +1,475 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+/*header*/
+header {
+  background-image:
+    url("Images/01.png"), url("Images/slider-background (1).jpeg");
+  background-size: cover, cover;
+  background-position: center, center;
+  background-repeat: no-repeat, no-repeat;
+  height: 100vh;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+  color: white;
+  letter-spacing: 1.3;
+}
+.logo {
+  font-size: 30px;
+}
+.info a {
+  text-decoration: none;
+  color: white;
+}
+.icons a:hover {
+  background-color: white;
+}
+.info a:active {
+  text-decoration: underline;
+}
+.info {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  font-size: 25px;
+  letter-spacing: 1.3;
+}
+.icons a {
+  background-color: #f78da7;
+  color: black;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+}
+.icons a {
+  text-decoration: none;
+}
+.info .active {
+  text-decoration: underline;
+  color: white;
+}
+.fixed-buttons {
+  position: fixed;
+  right: 0;
+  top: 60%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  z-index: 1000;
+}
+.demo-box {
+  background: white;
+  color: black;
+  padding: 20px 25px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.demo-box span {
+  font-size: 40px;
+  font-weight: bold;
+}
+.demo-box p {
+  margin: 0;
+  line-height: 1.2;
+}
+.buy-btn {
+  background: #ff0057;
+  color: white;
+  text-decoration: none;
+  padding: 22px 25px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: bold;
+}
+.buy-btn:hover {
+  opacity: 0.9;
+}
+/*chocolate*/
+button:hover {
+  background-color: black;
+  color: white;
+}
+.chocolate {
+  display: flex;
+  gap: 30px;
+  padding: 40px;
+  align-items: center;
+}
+.left {
+  width: 50%;
+}
+.left img {
+  width: 100%;
+  object-fit: cover;
+}
+.right h2 {
+  font-size: 60px;
+  line-height: 70px;
+  font-style: normal;
+  font-weight: 400;
+  width: 10px;
+  margin-left: 30%;
+  text-align: center;
+  font-style: italic;
+}
+.right {
+  width: 50%;
+  text-align: center;
+  margin-left: 50px;
+}
+.right h2 {
+  width: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-left: 100px;
+}
+.right p {
+  color: #565656;
+  font-size: 18px;
+  line-height: 28px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.5;
+}
+.right button {
+  padding: 10px 20px;
+  letter-spacing: 3px;
+  margin-top: 30px;
+}
+.top {
+  position: fixed;
+  right: 0;
+  top: 90%;
+  z-index: 1000;
+}
+.top {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 70px;
+  height: 70px;
+  border: 3px solid pink;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: pink;
+  font-size: 32px;
+  cursor: pointer;
+}
+/*Images*/
+.img {
+  display: flex;
+  gap: 20px;
+  position: relative;
+}
+.img img {
+  width: 100%;
+  object-fit: cover;
+}
+.overlay-text {
+  font-size: 50px;
+  width: 50px;
+  padding-left: 50px;
+}
+.item {
+  position: relative;
+}
+.img .overlay-text {
+  position: absolute;
+  top: 40%;
+  left: 10%;
+  color: white;
+  opacity: 0;
+  transition: 0.3s;
+}
+.overlay-text span {
+  font-style: italic;
+}
+.item:hover .overlay-text {
+  opacity: 1;
+}
+.item img:hover {
+  filter: brightness(40%);
+}
+/*cards*/
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  text-align: center;
+  line-height: 1.5;
+  margin: 50px;
+}
+.card img {
+  width: 100%;
+  object-fit: cover;
+}
+.card h3 {
+  color: #000000;
+  font-size: 26px;
+  line-height: 36px;
+  font-style: normal;
+  font-weight: 400;
+  letter-spacing: 0px;
+  text-transform: none;
+}
+.card p {
+  color: #565656;
+  font-size: 18px;
+  line-height: 28px;
+  font-style: normal;
+  font-weight: 400;
+}
+/*Videos*/
+video {
+  height: 80vh;
+  width: 100%;
+  object-fit: cover;
+  transition: 0.3s ease;
+}
+.video:hover {
+  transform: scale(1.1);
+}
+/*review*/
+.reviews {
+  background-image: url(Images/testimonials-background.png);
+  height: 80vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.review {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+  letter-spacing: 1.3;
+  line-height: 1.4;
+  width: 800px;
+  margin-left: 20%;
+  text-align: center;
+}
+.review h3 {
+  margin-top: 20%;
+  font-size: 60px;
+  line-height: 70px;
+  font-style: normal;
+  font-weight: 400;
+}
+.review p {
+  font-size: 18px;
+  line-height: 32px;
+  letter-spacing: 0px;
+  font-weight: 400;
+  font-style: normal;
+  color: #565656;
+}
+.review h4 {
+  font-size: 25px;
+  line-height: 35px;
+  letter-spacing: -0.2px;
+  font-weight: 400;
+  font-style: normal;
+  text-transform: none;
+  color: #000000;
+}
+.review .icon {
+  border: 1px solid black;
+  padding: 10px;
+}
+.icons {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
+/*location*/
+.location {
+  width: 100%;
+  height: 500px;
+}
+.location iframe {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.content {
+  width: 70%;
+  background: white;
+  margin: -150px auto 0 auto;
+  padding: 50px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 80px;
+  position: relative;
+  z-index: 10;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+.form {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.form input,
+.form textarea {
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid #222;
+  background: transparent;
+  padding: 15px 0;
+  margin-bottom: 30px;
+  font-size: 18px;
+}
+.form button {
+  width: 120px;
+  padding: 14px 0;
+  background: transparent;
+  border: 1px solid #222;
+  letter-spacing: 4px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.form button:hover {
+  background: black;
+  color: white;
+}
+.information {
+  flex: 1;
+  text-align: center;
+  padding-top: 20px;
+}
+.information h2 {
+  font-size: 52px;
+  font-weight: 300;
+  margin-bottom: 25px;
+}
+.information h2 span {
+  font-style: italic;
+  font-weight: bold;
+}
+.information p {
+  color: #777;
+  line-height: 1.9;
+  font-size: 18px;
+}
+.items {
+  background-image: url("Images/background-img-2.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 150vh;
+}
+/*assests*/
+.asset {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin: 50px;
+  transition: 0.3sec;
+  position: relative;
+  margin: -300px 50px 100px 50px;
+  z-index: 10;
+}
+.assets img {
+  width: 100%;
+  object-fit: cover;
+  cursor: pointer;
+}
+.assets .asset img:hover {
+  filter: brightness(50%);
+}
+/*footer*/
+footer {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+    url("Images/img-gallery-5-700x948.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 400px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.footer {
+  text-align: center;
+  color: white;
+}
+.footer .logo h5 {
+  font-size: 30px;
+}
+.footer p {
+  max-width: 400px;
+  margin: 20px auto;
+  line-height: 1.6;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+}
+.footer .icons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+/*Animation*/
+.leaf {
+  position: absolute;
+  width: 70px;
+  opacity: 0;
+  z-index: 5;
+  animation: fall 5s ease forwards;
+}
+.leaf1 {
+  left: 40px;
+  top: 500px;
+  animation-delay: 0.2s;
+}
+.leaf4 {
+  left: 150px;
+  top: 500px;
+  animation-delay: 0.2s;
+}
+.leaf2 {
+  right: 80px;
+  top: 200px;
+  animation-delay: 0.5s;
+}
+.leaf3 {
+  right: 100px;
+  top: 350px;
+  animation-delay: 0.8s;
+}
+.leaf5 {
+  right: 20px;
+  top: 300px;
+  animation-delay: 0.8s;
+}
+@keyframes fall {
+  0% {
+    transform: translateY(-300px) rotate(-40deg);
+    opacity: 0;
+  }
+
+  50% {
+    transform: translateY(-100px) rotate(20deg);
+    opacity: 1;
+  }
+
+  100% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 1;
+  }
+}

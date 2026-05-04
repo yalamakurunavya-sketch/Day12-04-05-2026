@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        /*header*/
+        header {
+            background-image: url(Images/graphic-1.png), url("Images/slider-background\ \(2\).jpeg");
+            background-size: cover cover;
+            background-position: left bottom, center;
+            background-repeat: no-repeat;
+            height: 90vh;
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+            color: white;
+            letter-spacing: 1.3;
+        }
+
+        .logo {
+            font-size: 30px;
+        }
+
+        .info a {
+            text-decoration: none;
+            color: white;
+        }
+
+        .info a:active {
+            text-decoration: underline;
+        }
+
+        .info {
+            display: flex;
+            flex-direction: row;
+            gap: 20px;
+            font-size: 25px;
+            letter-spacing: 1.3;
+        }
+
+        .icons a {
+            background-color: #f78da7;
+            color: black;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .icons a {
+            text-decoration: none;
+        }
+
+        .icons a:hover {
+            background-color: white;
+        }
+
+        .info .active {
+            text-decoration: underline;
+            color: white;
+        }
+
+        .title {
+            color: white;
+            text-align: center;
+            margin-top: 15%;
+        }
+
+        .title h1 {
+            font-size: 60px;
+            line-height: 66px;
+            font-weight: 400;
+            letter-spacing: 0px;
+        }
+
+        .fixed-buttons {
+            position: fixed;
+            right: 0;
+            top: 60%;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            z-index: 1000;
+        }
+
+        .demo-box {
+            background: white;
+            color: black;
+            padding: 20px 25px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .demo-box span {
+            font-size: 40px;
+            font-weight: bold;
+        }
+
+        .demo-box p {
+            margin: 0;
+            line-height: 1.2;
+        }
+
+        .buy-btn {
+            background: #ff0057;
+            color: white;
+            text-decoration: none;
+            padding: 22px 25px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: bold;
+        }
+
+        .buy-btn:hover {
+            opacity: 0.9;
+        }
+
+        .top {
+            position: fixed;
+            right: 0;
+            top: 90%;
+            z-index: 1000;
+        }
+
+        .top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 70px;
+            height: 70px;
+            border: 3px solid pink;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: pink;
+            font-size: 32px;
+            cursor: pointer;
+        }
+
+        /*chocolate*/
+        .chocolates {
+            display: flex;
+            gap: 30px;
+            padding: 40px;
+            align-items: center;
+            height: 90vh;
+            background-color: #FFF4F2;
+        }
+
+        .left-chocolate {
+            width: 50%;
+        }
+
+        .right-chocolate img {
+            width: 80%;
+            object-fit: cover;
+        }
+
+        .left-chocolate h2 {
+            font-size: 60px;
+            line-height: 70px;
+            font-style: normal;
+            font-weight: 400;
+            width: 10px;
+            margin-left: 30%;
+            text-align: center;
+            font-style: italic;
+        }
+
+
+        .left-chocolate {
+            width: 50%;
+            text-align: center;
+            margin-left: 50px;
+        }
+
+        .left-chocolate h2 {
+            width: 30px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding-left: 100px;
+        }
+
+        .left-chocolate p {
+            color: #565656;
+            font-size: 18px;
+            line-height: 28px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: 1.5;
+        }
+
+        .left-chocolate button {
+            padding: 10px 20px;
+            letter-spacing: 3px;
+            margin-top: 30px;
+        }
+
+        button:hover {
+            background-color: black;
+            color: white;
+        }
+
+        /*chocolate*/
+        .chocolate {
+            display: flex;
+            gap: 30px;
+            padding: 40px;
+            align-items: center;
+        }
+
+        .left {
+            width: 50%;
+        }
+
+        .left img {
+            width: 100%;
+            object-fit: cover;
+        }
+
+        .right h2 {
+            font-size: 60px;
+            line-height: 70px;
+            font-style: normal;
+            font-weight: 400;
+            width: 10px;
+            margin-left: 30%;
+            text-align: center;
+            font-style: italic;
+        }
+
+        .right {
+            width: 50%;
+            text-align: center;
+            margin-left: 50px;
+        }
+
+        .right h2 {
+            width: 30px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding-left: 100px;
+        }
+
+        .right p {
+            color: #565656;
+            font-size: 18px;
+            line-height: 28px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: 1.5;
+        }
+
+        .right button {
+            padding: 10px 20px;
+            letter-spacing: 3px;
+            margin-top: 30px;
+        }
+
+        /*footer*/
+        footer {
+            background-image:
+                linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+                url("Images/img-gallery-5-700x948.jpeg");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            height: 400px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .footer {
+            text-align: center;
+            color: white;
+        }
+
+        .footer .logo h5 {
+            font-size: 30px;
+        }
+
+        .footer p {
+            max-width: 400px;
+            margin: 20px auto;
+            line-height: 1.6;
+            font-size: 18px;
+            font-style: normal;
+            font-weight: 400;
+        }
+
+        .footer .icons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .icons a {
+            background-color: #f78da7;
+            color: black;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .icons a {
+            text-decoration: none;
+        }
+
+        .info .active {
+            text-decoration: underline;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="header">
+            <div class="logo">
+                <h1>bridge</h1>
+            </div>
+            <div class="info">
+                <a href="home.html">HOME</a>
+                <a href="team.html">TEAM</a>
+                <a href="about.html">ABOUT</a>
+                <a href="contact.html">CONTACT</a>
+            </div>
+            <div class="icons">
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+        </div>
+        <div class="fixed-buttons">
+            <div class="demo-box">
+                <span>630+</span>
+                <p>Bridge demos</p>
+            </div>
+            <a href="#" class="buy-btn">
+                <i class="fa-solid fa-bag-shopping"></i>
+                BUY NOW $69
+            </a>
+        </div>
+        <div class="title">
+            <h1>Our Team</h1>
+        </div>
+    </header>
+    <div class="top">
+        <i class="fa-solid fa-angles-up"></i>
+    </div>
+    <section class="chocolates">
+        <div class="left-chocolate">
+            <h2><span>History</span> of manufacturer</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit,
+                sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                Ut enim ad minim veniam quis nostrud exercitation</p>
+            <button>READ ALL</button>
+        </div>
+        <div class="right-chocolate">
+            <img src="Images/team-1.png" alt="">
+        </div>
+    </section>
+    <section class="chocolate">
+        <div class="left">
+            <img src="Images/team-2.png" alt="">
+        </div>
+        <div class="right">
+            <h2><span>History</span>of manufacturer</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit,
+                sed do eiusmod tempor incididunt ut labore et dolore magna
+                aliqua. Ut enim ad minim veniam quis nostrud exercitation</p>
+        </div>
+    </section>
+    <footer>
+        <div class="footer">
+            <div class="logo">
+                <h5>bridge</h5>
+            </div>
+            <p>&copy; Copyright Qode Interactive — All Rights Reserved Proudly Made For You.</p>
+            <div class="icons">
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
